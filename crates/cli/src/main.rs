@@ -686,7 +686,7 @@ fn build_sarif(findings: &[Finding], files_skipped: usize) -> serde_json::Value 
                 "shortDescription": { "text": describe_rule(name) },
                 "fullDescription": { "text": describe_rule(name) },
                 "defaultConfiguration": { "level": severity_to_sarif_level(sev) },
-                "helpUri": "https://github.com/SorobanGuard/Guard-CLI"
+                "helpUri": "https://github.com/StellarAnalyzer/StellarAnalyzer"
             })
         })
         .collect();
@@ -714,7 +714,7 @@ fn build_sarif(findings: &[Finding], files_skipped: usize) -> serde_json::Value 
             "tool": {
                 "driver": {
                     "name": "soroban-guard",
-                    "informationUri": "https://github.com/SorobanGuard/Guard-CLI",
+                    "informationUri": "https://github.com/StellarAnalyzer/StellarAnalyzer",
                     "rules": rules,
                     "version": env!("CARGO_PKG_VERSION"),
                     "semanticVersion": env!("CARGO_PKG_VERSION")
@@ -1287,7 +1287,7 @@ mod tests {
     #[test]
     fn json_payload_includes_rule_url() {
         let rule_url =
-            "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-require-auth-high";
+            "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-require-auth-high";
         let findings = vec![Finding {
             check_name: "missing-require-auth".to_string(),
             severity: Severity::High,
@@ -1412,7 +1412,7 @@ mod tests {
 
     #[test]
     fn markdown_written_to_file_when_output_provided() {
-        let rule_url = "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-require-auth-high";
+        let rule_url = "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-require-auth-high";
         let findings = vec![
             Finding {
                 check_name: "missing-require-auth".to_string(),

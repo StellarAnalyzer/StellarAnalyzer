@@ -1,4 +1,4 @@
-# Contributing to Guard CLI
+# Contributing to StellarAnalyzer
 
 Thank you for helping improve the static analyzer. This guide covers **local setup**, a **short `syn` tutorial with examples**, **how to add a check** (using `auth.rs` as a template), and **how to write test contracts**.
 
@@ -22,8 +22,8 @@ Release managers should follow the [crates.io release process](docs/release.md).
 2. **Clone this repository** and `cd` into the workspace root:
 
    ```bash
-   git clone https://github.com/SorobanGuard/Guard-CLI.git
-   cd Guard-CLI
+   git clone https://github.com/StellarAnalyzer/StellarAnalyzer.git
+   cd StellarAnalyzer
    ```
 
 3. **Build and run the full test suite:**

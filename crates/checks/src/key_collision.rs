@@ -109,7 +109,7 @@ fn emit_findings(symbol_keys: &KeyMap, findings: &mut Vec<Finding>) {
                         key, pos
                     ),
                     rule_url: Some(
-                        "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#symbol-key-collision-medium"
+                        "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#symbol-key-collision-medium"
                             .to_string(),
                     ),
                     suggestion: Some(format!(

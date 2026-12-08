@@ -248,7 +248,7 @@ impl Visit<'_> for StorageReadVisitor<'_> {
                             self.fn_name,
                         ),
                         rule_url: Some(
-                            "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#uninitialized-storage-read-high"
+                            "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#uninitialized-storage-read-high"
                                 .to_string(),
                         ),
                         suggestion: Some(

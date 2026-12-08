@@ -19,7 +19,7 @@
       "file_path": "src/lib.rs",
       "function_name": "bump",
       "line": 14,
-      "rule_url": "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-require-auth-high",
+      "rule_url": "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-require-auth-high",
       "severity": "high",
       "suggestion": "Add `env.require_auth();` as the first statement in the function body."
     },
@@ -29,7 +29,7 @@
       "file_path": "src/lib.rs",
       "function_name": "bump",
       "line": 14,
-      "rule_url": "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-event-emission-medium",
+      "rule_url": "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-event-emission-medium",
       "severity": "medium",
       "suggestion": "Add `env.events().publish((symbol_short!(\"bump\"), …), &payload)` after the storage write so off-chain indexers can track this state change."
     },
@@ -39,7 +39,7 @@
       "file_path": "src/lib.rs",
       "function_name": "bump",
       "line": 26,
-      "rule_url": "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-require-auth-high",
+      "rule_url": "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-require-auth-high",
       "severity": "high",
       "suggestion": "Add `env.require_auth();` as the first statement in the function body."
     },
@@ -49,7 +49,7 @@
       "file_path": "src/lib.rs",
       "function_name": "bump",
       "line": 26,
-      "rule_url": "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-event-emission-medium",
+      "rule_url": "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-event-emission-medium",
       "severity": "medium",
       "suggestion": "Add `env.events().publish((symbol_short!(\"bump\"), …), &payload)` after the storage write so off-chain indexers can track this state change."
     },
@@ -59,7 +59,7 @@
       "file_path": "src/lib.rs",
       "function_name": "bump",
       "line": 38,
-      "rule_url": "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-require-auth-high",
+      "rule_url": "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-require-auth-high",
       "severity": "high",
       "suggestion": "Add `env.require_auth();` as the first statement in the function body."
     },
@@ -69,7 +69,7 @@
       "file_path": "src/lib.rs",
       "function_name": "bump",
       "line": 38,
-      "rule_url": "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-event-emission-medium",
+      "rule_url": "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-event-emission-medium",
       "severity": "medium",
       "suggestion": "Add `env.events().publish((symbol_short!(\"bump\"), …), &payload)` after the storage write so off-chain indexers can track this state change."
     }

@@ -33,7 +33,7 @@ impl Check for MissingNonceCheck {
                             "State-mutating method with Address parameter lacks nonce/replay protection"
                                 .to_string(),
                         rule_url: Some(
-                            "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-nonce-medium"
+                            "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-nonce-medium"
                                 .to_string(),
                         ),
                         suggestion: Some(

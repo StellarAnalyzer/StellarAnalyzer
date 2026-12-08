@@ -1,14 +1,14 @@
-# Guard CLI
+# StellarAnalyzer
 
-[![CI](https://img.shields.io/github/actions/workflow/status/SorobanGuard/Guard-CLI/ci.yml?branch=main&label=CI)](https://github.com/SorobanGuard/Guard-CLI/actions/workflows/ci.yml)
-[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](https://github.com/SorobanGuard/Guard-CLI)
+[![CI](https://img.shields.io/github/actions/workflow/status/StellarAnalyzer/StellarAnalyzer/ci.yml?branch=main&label=CI)](https://github.com/StellarAnalyzer/StellarAnalyzer/actions/workflows/ci.yml)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](https://github.com/StellarAnalyzer/StellarAnalyzer)
 [![Rust Edition 2021](https://img.shields.io/badge/edition-2021-orange.svg)](Cargo.toml)
 <!-- crates.io badge: add once `soroban-guard-cli` is published —
 [![crates.io](https://img.shields.io/crates/v/soroban-guard-cli.svg)](https://crates.io/crates/soroban-guard-cli) -->
 
 > Static analysis engine for [Soroban](https://soroban.stellar.org/) smart contracts — securing the Stellar blockchain, one contract at a time.
 
-Guard CLI is a CLI-based static analyzer for Rust smart contracts deployed on the **Stellar network** via the Soroban smart contract platform. It detects vulnerabilities before your code ever touches the chain.
+StellarAnalyzer is a CLI-based static analyzer for Rust smart contracts deployed on the **Stellar network** via the Soroban smart contract platform. It detects vulnerabilities before your code ever touches the chain.
 
 ---
 
@@ -180,7 +180,7 @@ See [Architecture](docs/architecture.md) for the crate dependency graph, scan da
 types, and extension points.
 
 ```
-Guard-CLI/
+StellarAnalyzer/
 ├── Cargo.toml                  # workspace root
 ├── crates/
 │   ├── cli/                    # clap entrypoint & reporting
@@ -288,12 +288,12 @@ wrapper directly.
 
 ## Stellar Integration
 
-Guard CLI is designed to sit at the gate of your Stellar deployment pipeline. Soroban contracts are compiled to WASM and deployed to the Stellar network — Guard CLI catches vulnerabilities at the source level before any of that happens.
+StellarAnalyzer is designed to sit at the gate of your Stellar deployment pipeline. Soroban contracts are compiled to WASM and deployed to the Stellar network — StellarAnalyzer catches vulnerabilities at the source level before any of that happens.
 
 ### How it fits in
 
 ```
-[Source code] → Guard CLI scan → [WASM build] → [Stellar deploy]
+[Source code] → StellarAnalyzer scan → [WASM build] → [Stellar deploy]
 ```
 
 - Runs purely on Rust source — no Stellar SDK, no network connection, no wallet required.
@@ -327,7 +327,7 @@ stellar contract deploy \
 ### CI example (GitHub Actions)
 
 ```yaml
-- name: Guard CLI scan
+- name: StellarAnalyzer scan
   run: cargo run -p soroban-guard-cli -- scan ./my-contract --sarif --output findings.sarif
   # exits 1 on High findings — blocks the workflow
 

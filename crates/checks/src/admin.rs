@@ -94,7 +94,7 @@ impl Check for UnprotectedAdminCheck {
                      Anyone may invoke this entrypoint."
                 ),
                 rule_url: Some(
-                    "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#unprotected-admin-high"
+                    "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#unprotected-admin-high"
                         .to_string(),
                 ),
                 suggestion: Some(

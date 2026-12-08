@@ -1,6 +1,6 @@
 # Architecture
 
-Guard CLI is a Rust workspace split into three crates with one primary scan dependency path:
+StellarAnalyzer is a Rust workspace split into three crates with one primary scan dependency path:
 
 ```text
 cli → analyzer → checks

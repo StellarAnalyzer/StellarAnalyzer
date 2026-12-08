@@ -109,7 +109,7 @@ that severity.
   "line":          12,
   "function_name": "set_balance",
   "description":   "Public function writes to storage without calling env.require_auth().",
-  "rule_url":      "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-require-auth-high",
+  "rule_url":      "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-require-auth-high",
   "suggestion":    "Add env.require_auth(); at the top of the function body."
 }
 ```
@@ -187,7 +187,7 @@ value identically (i.e. use an optional/nullable field type, not a required one)
       "line": 12,
       "function_name": "set_balance",
       "description": "Public function writes to storage without calling env.require_auth().",
-      "rule_url": "https://github.com/SorobanGuard/Guard-CLI/blob/main/docs/checks.md#missing-require-auth-high",
+      "rule_url": "https://github.com/StellarAnalyzer/StellarAnalyzer/blob/main/docs/checks.md#missing-require-auth-high",
       "suggestion": "Add env.require_auth(); at the top of the function body."
     },
     {

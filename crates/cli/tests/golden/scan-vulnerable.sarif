@@ -128,7 +128,7 @@
       ],
       "tool": {
         "driver": {
-          "informationUri": "https://github.com/SorobanGuard/Guard-CLI",
+          "informationUri": "https://github.com/StellarAnalyzer/StellarAnalyzer",
           "name": "soroban-guard",
           "rules": [
             {
@@ -138,7 +138,7 @@
               "fullDescription": {
                 "text": "Method writes to storage without env.require_auth()"
               },
-              "helpUri": "https://github.com/SorobanGuard/Guard-CLI",
+              "helpUri": "https://github.com/StellarAnalyzer/StellarAnalyzer",
               "id": "missing-require-auth",
               "shortDescription": {
                 "text": "Method writes to storage without env.require_auth()"
@@ -151,7 +151,7 @@
               "fullDescription": {
                 "text": "State-mutating function emits no events"
               },
-              "helpUri": "https://github.com/SorobanGuard/Guard-CLI",
+              "helpUri": "https://github.com/StellarAnalyzer/StellarAnalyzer",
               "id": "missing-event-emission",
               "shortDescription": {
                 "text": "State-mutating function emits no events"
